@@ -1,0 +1,12 @@
+# Pengaturan lokal
+.vercel/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Berkas pribadi dan paket distribusi
+/Portofolio-Rifki.html
+/Catatan-Presentasi-Rifki.pdf
+/Website-Rifki-Publik.zip
